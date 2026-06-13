@@ -1,4 +1,4 @@
-# form control
+# Thank you page
 
 A Code created on thefrontend.org.
 
